@@ -1,0 +1,1 @@
+# contract-class-error
